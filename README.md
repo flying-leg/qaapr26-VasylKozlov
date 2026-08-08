@@ -25,5 +25,5 @@
 ## ⚙️ Як запустити тести локально
 
 1. Клонувати репозиторій:
-   ```bash
-   git clone [https://github.com/flying-leg/qaapr26-VasylKozlov.git](https://github.com/flying-leg/qaapr26-VasylKozlov.git)
+```bash
+git clone https://github.com/flying-leg/qaapr26-VasylKozlov.git
